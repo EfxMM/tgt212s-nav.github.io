@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MR &amp; BT Sınav Hazırlığı</title>
+<meta name="claude:search" content="Tıbbi görüntüleme (TGT 212) için MR ve BT çalışma sitesi. Kısa konu özetleri ve 20 MR, 10 BT soruluk sınav; yanlış cevaplarda doğru yerine ipucu verir. Artefaktlar, T1/T2, k-space, kalite kontrol. Flashcard ve test uygulaması gibi.">
+<style>
+:root{--bg:#eef1f3;--card:#fff;--ink:#14212a;--mute:#5b6b76;--line:#d5dde2;--acc:#17707a;--ok:#2b7a4b;--bad:#b3402f;--okbg:#e2f3e8;--badbg:#f8e4e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1418;--card:#162027;--ink:#e6edf1;--mute:#93a4af;--line:#26353f;--acc:#4fc0c9;--ok:#6fd096;--bad:#ff8b78;--okbg:#14301f;--badbg:#3a1c17}}
+:root[data-theme="dark"]{--bg:#0e1418;--card:#162027;--ink:#e6edf1;--mute:#93a4af;--line:#26353f;--acc:#4fc0c9;--ok:#6fd096;--bad:#ff8b78;--okbg:#14301f;--badbg:#3a1c17}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:28px 18px 8px;max-width:760px;margin:0 auto}
+h1{font:700 clamp(26px,6vw,38px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 6px}
+header p{margin:0;color:var(--mute)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:14px}
+nav div{max-width:760px;margin:0 auto;display:flex;gap:4px;padding:8px 12px}
+nav button{flex:1;padding:10px 8px;border:0;border-radius:8px;background:none;color:var(--mute);font:600 15px inherit;font-family:inherit;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--acc);color:var(--bg)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:16px 14px 60px}
+section[hidden]{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 10px}
+summary{padding:14px 16px;font-weight:650;cursor:pointer}
+details[open] summary{border-bottom:1px solid var(--line)}
+.b{padding:6px 16px 14px}
+.b ul{margin:8px 0;padding-left:20px}
+.b li{margin:4px 0}
+.b table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+.b th,.b td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+.tw{overflow-x:auto}
+.note{background:var(--okbg);border-left:4px solid var(--acc);padding:8px 12px;border-radius:6px;font-size:14px}
+.bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 56px);z-index:4;background:var(--bg);padding:8px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar .sc{font-weight:700;margin-right:auto}
+.bar button,.ghost{padding:8px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer;font:inherit;font-size:14px}
+.bar button[aria-pressed="true"]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px}
+.q.done{border-color:var(--ok)}
+.q h3{margin:0 0 4px;font-size:13px;color:var(--mute);font-weight:600}
+.q p{margin:0 0 10px;font-weight:600}
+.o{display:block;width:100%;text-align:left;padding:10px 12px;margin:6px 0;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--acc)}
+.o.ok{background:var(--okbg);border-color:var(--ok)}
+.o.no{background:var(--badbg);border-color:var(--bad)}
+.o:disabled{cursor:default}
+.hint{margin-top:8px;padding:8px 12px;border-radius:6px;background:var(--badbg);font-size:14px}
+.res{background:var(--card);border:1px solid var(--acc);border-radius:10px;padding:16px;margin-top:16px}
+@media (prefers-reduced-motion:no-preference){.o{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header>
+<h1>MR &amp; BT sınav hazırlığı</h1>
+<p>Ders notlarından kısa özet, ardından 30 soruluk sınav. Yanlışta doğruyu değil ipucunu görürsün.</p>
+</header>
+<nav><div role="tablist">
+<button role="tab" id="t0" aria-selected="true" aria-controls="p0">Özet</button>
+<button role="tab" id="t1" aria-selected="false" aria-controls="p1">Sınav</button>
+</div></nav>
+<main>
+<section id="p0" role="tabpanel" aria-labelledby="t0">
+<details open><summary>MR temelleri: T1, T2, intensite</summary><div class="b"><ul>
+<li><b>T1 (spin-örgü):</b> RF sonrası protonların longitudinal yönde eski konumuna dönmesi, enerjiyi örgüye verirler.</li>
+<li><b>T2 (spin-spin):</b> transvers sinyalin sönmesi. Magnet ve doku homojen olmadığı için defaz olur. <b>T2 &lt;&lt; T1</b>.</li>
+<li>TR = tekrarlama zamanı, TE = eko zamanı.</li>
+<li><b>T1A:</b> su (BOS) siyah, anatomiyi gösterir. <b>T2A:</b> su beyaz, patolojiyi gösterir.</li>
+<li>Lezyon (tümör, enflamasyon) su artışı nedeniyle T1’de hipointens, T2’de hiperintens.</li>
+<li>Beyin T1’de beyaz cevher hiperintens, gri cevher hipointens; T2’de tersi.</li>
+<li>Hiperintens = beyaza yakın, hipointens = siyaha yakın, izointens = eşit sinyal.</li>
+<li>Kompakt kemik ve hava her zaman siyah. Yetişkin kemik iliği yağlı olduğu için açık gri.</li>
+<li>Tendon, bağ, menisküs hipointens; karaciğer, dalak, böbrek izointens.</li></ul></div></details>
+<details><summary>Kontrast madde, fibrozis, avantajlar</summary><div class="b"><ul>
+<li><b>Gd-DTPA</b> T1’i kısaltır, bu yüzden sadece T1A’da kullanılır.</li>
+<li><b>Fibrozis</b> MR’da her zaman hipointens. Kitle T1 ve T2’de hipointens ise fibrozistir, gereksiz biyopsi önlenir. Lezyon T2’de hiperintens.</li>
+<li><b>Avantajlar:</b> iyonizan ışın yok; hastayı oynatmadan her düzlemde görüntü; yumuşak doku ayırımı yüksek; kemiğe komşu yapılar (kafa tabanı, beyin sapı, omurilik, eklemler) iyi; kan akımı kontrastsız görülür; kontrast madde iyotludan güvenli.</li>
+<li><b>Zayıf yanlar:</b> akciğer parankimi görüntülenemez; süre uzun; harekete duyarlı; kalp pili ve protezli hastalarda sorun; klostrofobi; pahalı.</li>
+<li>Pelvis (prostat, rahim evrelemesi) ve karaciğer yayılımı için MR en iyisi.</li></ul></div></details>
+<details><summary>K-space</summary><div class="b"><ul>
+<li>Sekans sırasında sayısal MR sinyallerinin toplandığı “geçici görüntü deposu”.</li>
+<li><b>Merkez:</b> kontrast ve SNR (düşük frekans). <b>Çevre:</b> çözünürlük ve kenar keskinliği (yüksek frekans).</li></ul></div></details>
+<details><summary>MR artefaktları</summary><div class="b"><div class="tw"><table>
+<tr><th>Artefakt</th><th>Neden ve görünüm</th><th>Çözüm</th></tr>
+<tr><td>Katlanma (aliasing)</td><td>Faz yönünde yetersiz örnekleme; FOV dışı doku karşı tarafa biner. Örnekleme hızı frekansın 2 katından fazla olmalı.</td><td>FOV’u büyüt (rezolüsyon düşer), presatürasyon, no phase wrap / oversampling / foldover suppression</td></tr>
+<tr><td>Blurring</td><td>Tüm çekim boyunca yavaş veya düzensiz hareket (yutkunma, öksürme, peristaltizm, göz). Kenar keskinliği kaybı.</td><td>Hasta eğitimi, sedasyon</td></tr>
+<tr><td>Smearing</td><td><b>K-space merkezi</b> dolarken ani hareket. Kontrast bilgisi bozulur.</td><td>Hasta eğitimi, sedasyon</td></tr>
+<tr><td>Ghosting</td><td><b>K-space çevresi</b> dolarken hareket (kalp, solunum, damar pulsasyonu). Yüksek sinyalli yapıların tekrarları, faz ekseninde yanlış kodlama.</td><td>Faz yönünü değiştir, tetikleme, satürasyon bandı</td></tr>
+<tr><td>Manyetik duyarlılık</td><td>Metal çevresinde nonlineer alan; sinyal void’i ve geometrik distorsiyon.</td><td>Kısa TE, geniş bant, SE/TSE</td></tr>
+<tr><td>Kimyasal şift</td><td>Yağ-su rezonans frekans farkı; <b>frekans kodlama yönünde</b> kayma. Alan gücüyle doğru, bant genişliğiyle ters orantılı.</td><td>Geniş bant, düşük alan</td></tr>
+<tr><td>Parsiyel volüm</td><td>Voksel içinde birden fazla doku; ortalama sinyal, kenar detayı kaybı.</td><td>İnce kesit</td></tr>
+<tr><td>Zipper</td><td>Frekans kodlama eksenine dik bant; RF sızıntısı (cep telefonu, açık kapı).</td><td>Kapıyı kapat, servis</td></tr>
+<tr><td>Spike</td><td>Balıksırtı gibi oblik çizgiler; k-space’te tek hatalı nokta (statik elektrik, kuru hava).</td><td>Nemi artır, servis</td></tr>
+<tr><td>Gibbs</td><td>Keskin kontrast yüzeylerinde paralel ince çizgiler; yüksek frekanslı veri az.</td><td>Matrisi artır</td></tr>
+</table></div>
+<p><b>Hareketi azaltma:</b> hasta eğitimi ve sedasyon, abdominal kompresyon, yüzüstü çekim, yağ baskılama, faz/frekans yönünü değiştirme, kalın kesit, solunum ve kalp tetikleme, satürasyon bandı, nefes tutmalı hızlı çekim.</p>
+<p><b>Manyetik duyarlılık:</b> manyetik güç çizgilerini çekme eğilimi. <b>Ferromanyetik</b> güçlü çeker (demir alaşımları), <b>paramanyetik</b> zayıf çeker (gadolinyum), <b>diamanyetik</b> zayıf iter (su). Titanyum, platin, alüminyum ferromanyetik değildir. Nedeni: ferromanyetik cisim veya yetersiz shimming.</p></div></details>
+<details><summary>Görüntü kalitesi: SNR, CNR, rezolüsyon</summary><div class="b"><ul>
+<li>Üç faktör: kontrast, uzaysal rezolüsyon, gürültü.</li>
+<li><b>SNR:</b> gürültü MR’da her zaman var; sinyal kaynağı sadece protonlar. <b>Uzun TR + kısa TE</b> yüksek SNR. Kesitler arası boşluk SNR’ı kısmen artırır.</li>
+<li><b>CNR:</b> lezyon ile normal doku sinyal farkı / gürültü.</li>
+<li>Rezolüsyon voksel boyutuna bağlı. Kesit inceltme ve FOV küçültme rezolüsyonu artırır ama <b>SNR’ı düşürür</b>.</li></ul></div></details>
+<details><summary>MR kalite kontrol</summary><div class="b"><ul>
+<li><b>Faraday kafesi (RF odası):</b> dış RF sinyallerinin görüntüye karışmasını engeller. Kapı tam kapanmalı. Fantomda tekrarlayan çizgi RF girişimini düşündürür.</li>
+<li>Manyetik alan cihaz çekim yapmasa da her zaman vardır.</li>
+<li>Fantom: bilinen boyutlu test nesnesi, hasta yerine çekilir. Testler: SNR, homojenlik, geometrik doğruluk, kesit kalınlığı/konumu, kontrast, ghosting, shimming, helyum.</li>
+<li>Hasarlı koil kullanılmaz. Uygunsuz sonuçta yerleşimi kontrol et, bir kez tekrarla, sürerse bildir. Kalibrasyon ve onarım teknisyenin işi değildir.</li></ul></div></details>
+<details><summary>Notlarda olmayan, hocanın dediği konular</summary><div class="b"><p class="note">Bunlar yüklenen notlarda yok, genel bilgidir. Kendi ders notunla doğrula.</p><ul>
+<li><b>Hasta manyetik alana girince:</b> protonlar B0 doğrultusunda hizalanır, net manyetizasyon oluşur, Larmor frekansında presesyon yapar.</li>
+<li><b>Paralel:</b> düşük enerjili, çoğunlukta. <b>Antiparalel:</b> yüksek enerjili, azınlıkta. Farkları net manyetizasyonu verir.</li>
+<li><b>Coiller:</b> body coil cihaza yerleşik, geniş alan. Yüzey coil yüzeye yakın yapılarda yüksek SNR. Hacim coil (baş, diz) çevreler.</li>
+<li><b>Slice overlap (cross-talk):</b> komşu kesitler birbirinin sinyalini bozar, SNR ve kontrast düşer; kesit arası boşlukla azalır.</li></ul></div></details>
+<details><summary>BT özeti</summary><div class="b"><ul>
+<li><b>HU:</b> −1000 ile +1000; su = 0, hava = −1000. <b>Piksel = FOV / matris</b>; FOV büyürse rezolüsyon düşer.</li>
+<li>FOV’u küçültmek için hasta tüpe yaklaşır, dedektörden uzaklaşır.</li>
+<li>Pencere <b>genişliği kontrastı</b>, pencere <b>seviyesi parlaklığı</b> kontrol eder.</li>
+<li>mAs ile doz doğrusal; mAs iki katına çıkınca SNR %41 artar.</li>
+<li><b>Smooth filtre:</b> kontrast rezolüsyon artar, gürültü azalır. <b>Sharp filtre:</b> uzaysal rezolüsyon ve gürültü artar.</li>
+<li><b>Pitch:</b> 1 konvansiyonel gibi; &gt;1 doz azalır, z rezolüsyon düşer, gürültü artar; &lt;1 overlap, doz artar.</li>
+<li>Spiral BT: slip ring, sürekli masa hareketi, interpolasyon. Kısa rotasyon zamanı hareket artefaktını azaltır.</li>
+<li>Gürültü = homojen ROI’de piksel değerlerinin standart sapması.</li>
+<li><b>Artefaktlar:</b> beam hardening (posterior fossa, petröz kemik; ince kesit, filtre, mAs); foton açlığı (omuz, streak); ring (tek dedektör, kalibrasyon); zebra (yüksek pitch; pitch düşür); stair-step (geniş kolimasyon); metal; inkomplet projeksiyon (FOV dışı); parsiyel volüm (ince kesit).</li>
+<li>Kalite kontrol: gürültü ve üniformite su fantomuyla (farklı ROI’lerde aynı HU hedeflenir); CT numarası tutarlılığı günlük.</li></ul></div></details>
+</section>
+
+<section id="p1" role="tabpanel" aria-labelledby="t1" hidden>
+<div class="bar">
+<span class="sc" id="sc">0 / 0 doğru</span>
+<button data-f="all" aria-pressed="true">Final (30)</button>
+<button data-f="MR" aria-pressed="false">MR (20)</button>
+<button data-f="BT" aria-pressed="false">BT (10)</button>
+<button id="rs">Sıfırla</button>
+</div>
+<div id="qs"></div>
+<div id="res"></div>
+</section>
+</main>
+<script>
+var Q=[
+["MR","Radyoterapi sonrası eski lezyon bölgesinde yeni bir kitle var; T1 ve T2’nin ikisinde de hipointens. En olası yorum?",["Tümör nüksü","Fibrozis","Ödem","Kist"],1,"Lezyonlar T2’de parlaktır. İki sekansta da koyu olan, su içermeyen doku hangisi?"],
+["MR","Faz yönünde FOV dışındaki doku karşı tarafa binmiş. Doğru ad ve çözüm?",["Hareket – faz yönünü değiştirmek","Katlanma – FOV’u büyütmek","Gibbs – matrisi küçültmek","Kimyasal şift – bandı artırmak"],1,"Yetersiz örnekleme ve “wrap around” kelimeleri hangi artefaktı çağrıştırıyor? Çözüm, dışarıda kalan dokuyu içeri almak."],
+["MR","K-space’in merkezi dolarken hasta aniden hareket ediyor. Ne görülür?",["Ghosting","Smearing","Zipper","Gibbs"],1,"Merkez hangi bilgiyi taşır? Bu bilgi bozulunca yapılar birbirine karışır; ghost ise çevre dolarken olur."],
+["MR","Hangisi manyetik duyarlılık artefaktını azaltmaz?",["Kısa TE","Bant genişliğini artırmak","GRE ve eko-planar seçmek","SE ve TSE kullanmak"],2,"Metal çevresindeki faz kaymasına en duyarlı sekanslar hangileri? Onları tercih etmek sorunu büyütür."],
+["MR","Kimyasal şift en belirgin hangi koşulda olur?",["Düşük alan, geniş bant","Yüksek alan, dar bant","Yüksek alan, geniş bant","Düşük alan, dar bant"],1,"Alan gücüyle doğru, bant genişliğiyle ters orantılı. İkisini aynı anda büyütecek kombinasyonu seç."],
+["MR","Faraday kafesinin görevi nedir?",["Manyetik alanı oda dışına sızdırmamak","Dış RF sinyallerinin görüntüye karışmasını engellemek","Helyumu soğuk tutmak","Gradyan bobinlerini soğutmak"],1,"Kafesin adı “RF odası” ile birlikte geçer. Zipper artefaktının dış kaynağını düşün."],
+["MR","Hasta yokken fantom görüntüsünde frekans kodlama eksenine dik tekrarlayan bant var. İlk şüphe ve kontrol?",["Katlanma – FOV büyüt","RF girişimi – kapı ve odadaki izinsiz cihaz","Kimyasal şift – bandı artır","Gibbs – matrisi artır"],1,"Hareket yok, hasta yok. Dışarıdan sızan hangi sinyal kaynakları sayılmıştı (kapı, telefon)?"],
+["MR","T2 ağırlıklı görüntüde BOS ve lezyon nasıl görünür?",["BOS siyah, lezyon hipointens","BOS beyaz, lezyon hiperintens","BOS beyaz, lezyon hipointens","BOS siyah, lezyon hiperintens"],1,"T2 patolojiyi gösterir; suyu parlak yapar. Lezyonda su artar."],
+["MR","Gd-DTPA için doğru olan hangisi?",["T2’yi uzatır, T2A’da kullanılır","Dokunun T1’ini kısaltır, T1A’da kullanılır","T1’i uzatır, T1A’da kullanılır","İyonizandır, bu yüzden güvenli değildir"],1,"Kontrast madde “sadece T1 ağırlıklı” görüntülerde kullanılıyordu. Parlaklık artıyorsa T1 ne olmuş olmalı?"],
+["MR","K-space için doğru olan hangisi?",["Merkez çözünürlük ve kenar keskinliğini taşır","Merkez kontrast ve SNR bilgisini taşır","Çevre sadece düşük frekans içerir","Hareketten etkilenmez"],1,"Düşük frekans = geniş, yumuşak kontrast farkları. Düşük frekanslar k-space’in neresinde?"],
+["MR","Ghosting hakkında doğru olan hangisi?",["K-space merkezi dolarken, frekans yönünde oluşur","K-space çevresi dolarken, faz yönünde tekrarlar oluşur","Sadece metal varlığında oluşur","Matris küçültülünce azalır"],1,"Kalp ve solunum gibi periyodik hareketler; nesne faz ekseni boyunca yanlış yere kodlanır."],
+["MR","Aşağıdakilerden hangisi MR artefaktı DEĞİLDİR?",["Katlanma","Kimyasal şift","Zebra","Gibbs"],2,"Zebra artefaktı yüksek pitch ile ilişkiliydi. Pitch hangi cihazın parametresi?"],
+["MR","Manyetik özellikler için doğru eşleşme hangisi?",["Gadolinyum diamanyetik","Su diamanyetik, zayıf iter","Titanyum güçlü ferromanyetik","Demir alaşımları zayıf çeker"],1,"İtmek diamanyetiktir. Günlük hayatta en bol bulunan, MR’da en çok sinyal veren madde hangisi?"],
+["MR","Kesit kalınlığı 5 mm’den 2 mm’ye indirilirse?",["Parsiyel volüm artar, SNR artar","Parsiyel volüm azalır, SNR düşer","Parsiyel volüm azalır, SNR artar","İkisi de değişmez"],1,"Voksel küçülüyor: içindeki doku karışımı ve toplanan proton sayısı nasıl değişir?"],
+["MR","Gibbs (truncation) artefaktını azaltmak için ne yapılır?",["Matrisi küçültmek","Matrisi artırmak","FOV’u küçültmek","Kesiti kalınlaştırmak"],1,"Keskin kenarları belirleyen yüksek frekanslı veri yetersiz örnekleniyor. Örnek sayısını artırmak için?"],
+["MR","Yüksek SNR için hangi TR/TE seçilir?",["Kısa TR, uzun TE","Uzun TR, kısa TE","Kısa TR, kısa TE","Uzun TR, uzun TE"],1,"Protonlar tam toparlansın, sinyal sönmeden okunsun."],
+["MR","Hangisi MR’ın avantajı DEĞİLDİR?",["İyonizan ışın kullanılmaması","Akciğer parankiminin çok iyi görüntülenmesi","Her düzlemde görüntü alınması","Kemiğe komşu yapıların iyi görülmesi"],1,"Hava ile dolu doku MR’da ne yapar? Zayıf yanlar listesine bak."],
+["MR","Fantomda bölgesel kararma var (kafa koili), aynı protokolde tekrar çekimde de sürüyor. Doğru yaklaşım?",["Hasta çekimine devam etmek","Sonucu kaydedip bildirmek, gerekirse koili kullanımdan çıkarmak","Koili kendin kalibre etmek","Sekansı değiştirip yeniden denemek"],1,"Teknisyenin görev sınırı: kontrol, kaydet, bildir. Kalibrasyon kimin işi?"],
+["MR","Paralel ve antiparalel protonlar için doğru olan (genel bilgi)?",["Antiparalel olanlar çoğunluktadır","Paralel olanlar düşük enerjili ve çoğunluktadır","İkisi eşit sayıdadır","Paralel olanlar yüksek enerjilidir"],1,"Doğal eğilim düşük enerjili duruma yerleşmektir. Net manyetizasyonu kim yaratır?"],
+["MR","Slice overlap (cross-talk) için doğru olan (genel bilgi)?",["Komşu kesitlerin birbirinin sinyalini bozması; kesit arası boşlukla azalır","Kesitlerin hiç örtüşmemesi","Sadece yağ baskılı sekanslarda olur","Gibbs artefaktının diğer adıdır"],0,"“Kesitler arası boşluk SNR’ı kısmen artırır” cümlesini hatırla."],
+["BT","Sharp (kemik) filtre ile yumuşak doku filtresi karşılaştırıldığında doğru olan?",["Sharp’ta kontrast rezolüsyon artar, gürültü azalır","Sharp’ta uzaysal rezolüsyon artar, gürültü artar","Sharp’ta uzaysal rezolüsyon azalır, gürültü artar","Gürültü farkı yoktur"],1,"Keskinlik ve gürültü birlikte gider. Smooth hangisini kazandırıyordu?"],
+["BT","Pitch 1’den 2’ye çıkarılırsa?",["Doz artar, z rezolüsyon artar","Doz azalır, z rezolüsyon azalır, gürültü artar","Doz azalır, z rezolüsyon artar","Doz değişmez"],1,"Hasta daha hızlı taranıyor. Z eksenindeki örnekleme sıklaşır mı seyrekleşir mi?"],
+["BT","FOV 40 cm’den 20 cm’ye iniyor, matris 512×512 sabit. Hangisi doğru?",["Piksel ≈0,78 mm’den ≈0,39 mm’ye iner, rezolüsyon artar","Piksel büyür, rezolüsyon artar","Piksel ≈0,39’dan ≈0,78 mm’ye çıkar, rezolüsyon azalır","Piksel değişmez"],0,"Piksel = FOV / matris. 400/512 ile 200/512’yi hesapla."],
+["BT","HU ölçeği için doğru olan hangisi?",["Su +1000, hava 0","Su 0, hava −1000","Su −1000, hava 0","Su +100, hava −100"],1,"Ölçek suyun zayıflamasını sıfır kabul eder."],
+["BT","Pencere genişliği ve seviyesi neyi kontrol eder?",["Genişlik parlaklığı, seviye kontrastı","Genişlik kontrastı, seviye parlaklığı","İkisi de kontrastı","İkisi de gürültüyü"],1,"Seviye, genişliğin tam orta noktasıdır."],
+["BT","mAs iki katına çıkarılırsa?",["SNR yaklaşık %41 artar, doz artar","SNR iki katı olur, doz aynı kalır","SNR düşer, doz artar","SNR değişmez, doz iki katı olur"],0,"Doz mAs ile doğrusal. SNR ise karekökle artar (√2)."],
+["BT","Petröz kemik ve posterior fossa çevresinde koyu çizgilenme. Hangisi?",["Ring","Beam hardening","Zebra","Stair-step"],1,"Düşük enerjili fotonlar emilip demet “sertleşiyor”. Yoğun kemiğin çevresinde olur."],
+["BT","Ring artefaktının nedeni ve çözümü?",["Hareket – sedasyon","Tek dedektör bozulması – kalibrasyon","Metal – kV artırma","Yüksek pitch – düşürme"],1,"Halka, merkezden eşit uzaklıkta tek bir kanalın hatasından doğar."],
+["BT","Reformat görüntüde zebra artefaktını azaltmak için?",["Pitch’i düşürmek","Pitch’i artırmak","Kolimasyonu genişletmek","mAs’i azaltmak"],0,"Z eksenindeki rezolüsyon bozulduğunda çıkar; sebep pitch’in yüksekliği."],
+["BT","BT’de gürültü nasıl ölçülür?",["ROI’de HU ortalamasıyla","ROI’de HU standart sapmasıyla","En yüksek HU ile","Piksel sayısıyla"],1,"Mükemmel dünyada su fantomunda tüm pikseller 0 olurdu. Sapma neyi ölçer?"]
+];
+var st=[],f="all",qs=document.getElementById("qs");
+function reset(){st=Q.map(function(){return{first:null,done:false}});render()}
+function vis(){return Q.map(function(q,i){return i}).filter(function(i){return f==="all"||Q[i][0]===f})}
+function render(){
+qs.innerHTML="";var v=vis();
+v.forEach(function(i,n){
+var q=Q[i],s=st[i],d=document.createElement("div");d.className="q"+(s.done?" done":"");
+var h=document.createElement("h3");h.textContent=q[0]+" · Soru "+(n+1);d.appendChild(h);
+var p=document.createElement("p");p.textContent=q[1];d.appendChild(p);
+var hint=document.createElement("div");hint.className="hint";hint.hidden=true;hint.setAttribute("role","status");
+q[2].forEach(function(t,k){
+var b=document.createElement("button");b.className="o";b.textContent=String.fromCharCode(65+k)+") "+t;b.disabled=s.done;
+if(s.done&&k===q[3])b.classList.add("ok");
+b.onclick=function(){
+if(k===q[3]){if(s.first===null)s.first=true;s.done=true;render();score()}
+else{if(s.first===null)s.first=false;b.classList.add("no");b.disabled=true;hint.hidden=false;hint.textContent="İpucu: "+q[4];score(true)}};
+d.appendChild(b)});
+d.appendChild(hint);qs.appendChild(d)});
+score()}
+function score(skip){
+var v=vis(),ok=v.filter(function(i){return st[i].first===true}).length,dn=v.filter(function(i){return st[i].done}).length;
+document.getElementById("sc").textContent="İlk denemede "+ok+" / "+v.length+" doğru";
+var r=document.getElementById("res");
+if(dn===v.length&&v.length){var pc=Math.round(100*ok/v.length);
+r.innerHTML="";var c=document.createElement("div");c.className="res";
+c.textContent="Bitti. İlk denemede "+ok+" / "+v.length+" (%"+pc+"). "+(pc>=85?"Sınava hazırsın.":"İpucu aldığın konulara Özet sekmesinden bir daha bak, sonra Sıfırla ile tekrar çöz.");
+r.appendChild(c)}else r.innerHTML=""}
+document.querySelectorAll(".bar [data-f]").forEach(function(b){b.onclick=function(){
+f=b.dataset.f;document.querySelectorAll(".bar [data-f]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}});
+document.getElementById("rs").onclick=reset;
+[0,1].forEach(function(i){document.getElementById("t"+i).onclick=function(){
+[0,1].forEach(function(j){document.getElementById("t"+j).setAttribute("aria-selected",j===i);document.getElementById("p"+j).hidden=j!==i});window.scrollTo(0,0)}});
+reset();
+</script>
+</body>
+</html>
