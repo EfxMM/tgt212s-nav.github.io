@@ -32,7 +32,7 @@ details[open] summary{border-bottom:1px solid var(--line)}
 .b table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
 .b th,.b td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
 .tw{overflow-x:auto}
-.note{background:var(--okbg);border-left:4px solid var(--acc);padding:8px 12px;border-radius:6px;font-size:14px}
+.note{margin:0 0 12px;background:var(--okbg);border-left:4px solid var(--acc);padding:8px 12px;border-radius:6px;font-size:14px}
 .bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 56px);z-index:4;background:var(--bg);padding:8px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .bar .sc{font-weight:700;margin-right:auto}
 .bar button,.ghost{padding:8px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer;font:inherit;font-size:14px}
@@ -54,7 +54,7 @@ details[open] summary{border-bottom:1px solid var(--line)}
 <body>
 <header>
 <h1>MR &amp; BT sınav hazırlığı</h1>
-<p>Ders notlarından kısa özet, ardından 30 soruluk sınav. Yanlışta doğruyu değil ipucunu görürsün.</p>
+<p>Sadece ders notlarından hazırlanmış sade özet ve 30 soruluk sınav. Yanlışta doğruyu değil ipucunu görürsün.</p>
 </header>
 <nav><div role="tablist">
 <button role="tab" id="t0" aria-selected="true" aria-controls="p0">Özet</button>
@@ -62,66 +62,111 @@ details[open] summary{border-bottom:1px solid var(--line)}
 </div></nav>
 <main>
 <section id="p0" role="tabpanel" aria-labelledby="t0">
-<details open><summary>MR temelleri: T1, T2, intensite</summary><div class="b"><ul>
-<li><b>T1 (spin-örgü):</b> RF sonrası protonların longitudinal yönde eski konumuna dönmesi, enerjiyi örgüye verirler.</li>
-<li><b>T2 (spin-spin):</b> transvers sinyalin sönmesi. Magnet ve doku homojen olmadığı için defaz olur. <b>T2 &lt;&lt; T1</b>.</li>
-<li>TR = tekrarlama zamanı, TE = eko zamanı.</li>
-<li><b>T1A:</b> su (BOS) siyah, anatomiyi gösterir. <b>T2A:</b> su beyaz, patolojiyi gösterir.</li>
-<li>Lezyon (tümör, enflamasyon) su artışı nedeniyle T1’de hipointens, T2’de hiperintens.</li>
-<li>Beyin T1’de beyaz cevher hiperintens, gri cevher hipointens; T2’de tersi.</li>
-<li>Hiperintens = beyaza yakın, hipointens = siyaha yakın, izointens = eşit sinyal.</li>
-<li>Kompakt kemik ve hava her zaman siyah. Yetişkin kemik iliği yağlı olduğu için açık gri.</li>
-<li>Tendon, bağ, menisküs hipointens; karaciğer, dalak, böbrek izointens.</li></ul></div></details>
-<details><summary>Kontrast madde, fibrozis, avantajlar</summary><div class="b"><ul>
-<li><b>Gd-DTPA</b> T1’i kısaltır, bu yüzden sadece T1A’da kullanılır.</li>
-<li><b>Fibrozis</b> MR’da her zaman hipointens. Kitle T1 ve T2’de hipointens ise fibrozistir, gereksiz biyopsi önlenir. Lezyon T2’de hiperintens.</li>
-<li><b>Avantajlar:</b> iyonizan ışın yok; hastayı oynatmadan her düzlemde görüntü; yumuşak doku ayırımı yüksek; kemiğe komşu yapılar (kafa tabanı, beyin sapı, omurilik, eklemler) iyi; kan akımı kontrastsız görülür; kontrast madde iyotludan güvenli.</li>
-<li><b>Zayıf yanlar:</b> akciğer parankimi görüntülenemez; süre uzun; harekete duyarlı; kalp pili ve protezli hastalarda sorun; klostrofobi; pahalı.</li>
-<li>Pelvis (prostat, rahim evrelemesi) ve karaciğer yayılımı için MR en iyisi.</li></ul></div></details>
-<details><summary>K-space</summary><div class="b"><ul>
-<li>Sekans sırasında sayısal MR sinyallerinin toplandığı “geçici görüntü deposu”.</li>
-<li><b>Merkez:</b> kontrast ve SNR (düşük frekans). <b>Çevre:</b> çözünürlük ve kenar keskinliği (yüksek frekans).</li></ul></div></details>
+<p class="note">Bu sayfadaki her bilgi yüklediğin ders notlarından alındı. Notlarda geçmeyen konular yok.</p>
+<details open><summary>Relaksasyon, T1, T2, TR, TE nedir?</summary><div class="b"><ul>
+<li><b>Relaksasyon (gevşeme):</b> RF dalgasıyla uyarılan protonların, uyarı bitince eski hallerine dönmesi. İki şekilde olur: T1 ve T2.</li>
+<li><b>T1 relaksasyonu (spin-örgü):</b> protonların <b>uzunlamasına (longitudinal)</b> yönde eski hallerine dönmeleri için gereken süre. Dönerken enerjiyi çevre dokuya (örgüye) verirler.</li>
+<li><b>T2 relaksasyonu (spin-spin):</b> protonların <b>enine (transvers)</b> yöndeki sinyalinin sönme süresi. RF bitince sinyal hızla kaybolur (defaz), çünkü magnet alanı ve doku tam homojen değildir. <b>T2, T1’den çok daha kısadır.</b></li>
+<li><b>TR:</b> tekrarlama zamanı. <b>TE:</b> eko zamanı.</li>
+<li><b>T1 ağırlıklı görüntü:</b> T1 farkına göre oluşur; su (BOS) siyah, anatomiyi iyi gösterir. <b>T2 ağırlıklı görüntü:</b> T2 farkına göre oluşur; su beyaz, patolojiyi iyi gösterir.</li>
+<li>Yüksek SNR için uzun TR ve kısa TE seçilir.</li></ul></div></details>
+<details><summary>MR: T1, T2 ve parlak/koyu görüntü</summary><div class="b"><ul>
+<li><b>T1 (gevşeme):</b> RF ile uyarılan protonların, uzunlamasına (longitudinal) yönde eski hallerine dönme süresi.</li>
+<li><b>T2 (gevşeme):</b> protonların, enine (transvers) yönde sinyalinin sönme süresi.</li>
+<li><b>TR</b> = tekrarlama zamanı, <b>TE</b> = eko zamanı.</li>
+<li><b>T1 ağırlıklı:</b> su (BOS) siyah, <b>anatomiyi</b> iyi gösterir. <b>T2 ağırlıklı:</b> su beyaz, <b>patolojiyi</b> iyi gösterir.</li>
+<li>Beyaza yakın = <b>hiperintens</b> (yüksek sinyal). Siyaha yakın = <b>hipointens</b> (düşük sinyal). Eşit = <b>izointens</b>.</li>
+<li>Kompakt kemik ve hava sinyal vermez, hep siyah. Yetişkinde kemik iliği yağlıdır, o yüzden kemik açık gri görünür.</li>
+<li>Tendon, bağ, menisküs hipointens. Karaciğer, dalak, böbrek izointens.</li>
+<li>Beyin T1’de: beyaz cevher parlak, gri cevher koyu. T2’de tersi.</li>
+<li><b>Lezyon</b> (tümör, enflamasyon): içinde su artar, bu yüzden T1’de koyu, T2’de parlak.</li></ul></div></details>
+<details><summary>MR: kontrast madde, fibrozis, avantaj ve zayıf yanlar</summary><div class="b"><ul>
+<li>En sık kullanılan kontrast madde <b>Gadolinyum DTPA (GdDTPA)</b>. Oturduğu dokunun T1’ini kısaltır, bu yüzden <b>sadece T1 ağırlıklı</b> görüntülerde kullanılır.</li>
+<li><b>Fibrozis</b> (eski yara dokusu) MR’de <b>her zaman hipointens</b>. Işın tedavisi sonrası çıkan kitle T1 ve T2’de koyuysa fibrozistir, gereksiz biyopsi yapılmaz. Lezyon T2’de parlaktır.</li>
+<li><b>Avantajlar:</b> iyonizan ışın yok; hasta yer değiştirmeden her düzlemde görüntü; yumuşak doku ayrımı yüksek; kemiğe komşu yapılar iyi görülür (kafa tabanı, beyin sapı, omurilik, eklemler); kan akımı kontrastsız görülür; kontrast madde iyotludan daha güvenli.</li>
+<li><b>Zayıf yanlar:</b> akciğer parankimi görüntülenemez; süre uzun; harekete duyarlı; bazı hastalar tünele giremez; kalp pili ve protezli hastalarda sorun; klostrofobi (açık MR ile bakılabilir); pahalı.</li>
+<li>Pelvis (prostat, rahim kanseri evrelemesi) ve kanserin karaciğer yayılımı için MR en iyisidir.</li>
+<li>Spin eko (SE) ana yöntem ama uzun sürer; beyin için tek planda yaklaşık 3,5 dakika. Hareket görüntünün tamamını bozar.</li>
+<li>Beyin MR: hasta sırtüstü, baş önce girer. Kesit 5 mm ve altı, aralık 1 mm, FOV 22-25 cm, kontrast 0,05-0,3 mmol/kg. Boyun MR: kesit 3-5 mm, FOV 18-20 cm, kontrast 0,1-0,2 mmol/kg.</li></ul></div></details>
+<details><summary>MR: K-space</summary><div class="b"><ul>
+<li>Sekans sırasında sayısal MR sinyallerinin toplandığı “geçici görüntü deposu”. Dolunca görüntünün tüm verisi hazırdır.</li>
+<li><b>Orta kısmı:</b> kontrast ve SNR bilgisi (düşük frekanslı sinyaller).</li>
+<li><b>Dış kısmı:</b> çözünürlük ve kenar keskinliği (yüksek frekanslı sinyaller).</li>
+<li><b>Ne işe yarar, neden önemli?</b> Görüntü k-space dolunca oluşur. Bu yüzden çekim sırasında k-space’in <b>neresi</b> bozulursa görüntünün o bilgisi bozulur: orta bozulursa kontrast, dış bozulursa kenar keskinliği.</li>
+<li><b>Hareketle bağlantısı:</b> hareketin görünümü, hareket sırasında k-space’in neresinin dolduğuna bağlıdır. <b>Ortası</b> dolarken ani hareket = <b>smearing</b> (kontrast bilgisi, yapılar birbirine karışır). <b>Çevresi</b> dolarken hareket = <b>ghosting</b> (kenar keskinliği, parlak yapıların tekrarları). Tüm çekim boyunca yavaş hareket = <b>blurring</b>.</li>
+<li><b>Spike (çivi):</b> k-space’te tek bir hatalı veri noktası (gürültü) tüm görüntüyü etkileyen eğik çizgilere yol açar. Nedeni statik elektrik, gevşek bağlantı, kuru hava, hasta battaniyesi. Çözüm: nemi artır, servis çağır.</li>
+<li><b>Gibbs (trunkasyon):</b> kenar özelliklerini belirleyen yüksek frekanslı veri az toplanırsa (undersampling) veya matris küçükse oluşur. Matris sayısı artırılınca engellenir.</li>
+<li><b>Katlanma:</b> MR sinyali yetersiz örneklenirse oluşur. Örnekleme hızı, sinyal frekansının 2 katından fazla olmalı.</li></ul></div></details>
 <details><summary>MR artefaktları</summary><div class="b"><div class="tw"><table>
 <tr><th>Artefakt</th><th>Neden ve görünüm</th><th>Çözüm</th></tr>
-<tr><td>Katlanma (aliasing)</td><td>Faz yönünde yetersiz örnekleme; FOV dışı doku karşı tarafa biner. Örnekleme hızı frekansın 2 katından fazla olmalı.</td><td>FOV’u büyüt (rezolüsyon düşer), presatürasyon, no phase wrap / oversampling / foldover suppression</td></tr>
-<tr><td>Blurring</td><td>Tüm çekim boyunca yavaş veya düzensiz hareket (yutkunma, öksürme, peristaltizm, göz). Kenar keskinliği kaybı.</td><td>Hasta eğitimi, sedasyon</td></tr>
-<tr><td>Smearing</td><td><b>K-space merkezi</b> dolarken ani hareket. Kontrast bilgisi bozulur.</td><td>Hasta eğitimi, sedasyon</td></tr>
-<tr><td>Ghosting</td><td><b>K-space çevresi</b> dolarken hareket (kalp, solunum, damar pulsasyonu). Yüksek sinyalli yapıların tekrarları, faz ekseninde yanlış kodlama.</td><td>Faz yönünü değiştir, tetikleme, satürasyon bandı</td></tr>
-<tr><td>Manyetik duyarlılık</td><td>Metal çevresinde nonlineer alan; sinyal void’i ve geometrik distorsiyon.</td><td>Kısa TE, geniş bant, SE/TSE</td></tr>
-<tr><td>Kimyasal şift</td><td>Yağ-su rezonans frekans farkı; <b>frekans kodlama yönünde</b> kayma. Alan gücüyle doğru, bant genişliğiyle ters orantılı.</td><td>Geniş bant, düşük alan</td></tr>
-<tr><td>Parsiyel volüm</td><td>Voksel içinde birden fazla doku; ortalama sinyal, kenar detayı kaybı.</td><td>İnce kesit</td></tr>
-<tr><td>Zipper</td><td>Frekans kodlama eksenine dik bant; RF sızıntısı (cep telefonu, açık kapı).</td><td>Kapıyı kapat, servis</td></tr>
-<tr><td>Spike</td><td>Balıksırtı gibi oblik çizgiler; k-space’te tek hatalı nokta (statik elektrik, kuru hava).</td><td>Nemi artır, servis</td></tr>
-<tr><td>Gibbs</td><td>Keskin kontrast yüzeylerinde paralel ince çizgiler; yüksek frekanslı veri az.</td><td>Matrisi artır</td></tr>
+<tr><td>Katlanma (aliasing)</td><td>Faz yönü yanlış seçildi; MR sinyali yetersiz örneklendi. Örnekleme hızı, sinyal frekansının 2 katından fazla olmalı. Pratikte faz kodlama yönünde olur, FOV dışındaki doku karşı tarafa biner.</td><td>FOV’u yeterince büyük tut (uzaysal rezolüsyon düşer, süre uzar). Presatürasyon, no phase wrap (GE), oversampling (Siemens), foldover suppression (Philips)</td></tr>
+<tr><td>Hareket</td><td>Görünüm; hareketin süresine, genliğine, periyodik olup olmadığına ve k-space’in neresi dolarken olduğuna bağlı.</td><td>Aşağıdaki liste</td></tr>
+<tr><td>Blurring (bulanıklaşma)</td><td>Tüm çekim boyunca süren yavaş hareket. Kenar keskinliği kaybolur. Düzensiz hareketlerde: kaba hareket, peristaltizm, yutkunma, öksürme, göz hareketi.</td><td>Hareket listesi</td></tr>
+<tr><td>Smearing (çamurlaşma)</td><td><b>K-space’in ortası</b> dolarken ani hareket (kontrast bilgisi). Yapılar birbirine karışır.</td><td>Hareket listesi</td></tr>
+<tr><td>Ghosting (hayalet)</td><td><b>K-space’in çevresi</b> dolarken hareket (kenar keskinliği). Parlak yapıların tekrarları görülür; damar pulsasyonu, kalp, solunum. Nesne faz ekseni boyunca yanlış yere kodlanır.</td><td>Faz yönünü değiştir; hareket listesi</td></tr>
+<tr><td>Manyetik duyarlılık</td><td>Metal çevresinde sinyal kaybı (void) ve şekil bozulması.</td><td>Kısa TE; bant genişliğini artır; GRE ve eko-planar yerine SE ve TSE</td></tr>
+<tr><td>Kimyasal şift</td><td>Sudaki hidrojenin rezonans frekansı yağdakinden fazladır. <b>Frekans kodlama yönünde</b> kayma olur. Manyetik alan gücüyle <b>doğru</b>, bant genişliği (RF BW) ile <b>ters</b> orantılı.</td><td>-</td></tr>
+<tr><td>Parsiyel volüm</td><td>Bir vokselde birden fazla doku varsa ortalama sinyal görünür. Kenar detayı ve uzaysal rezolüsyon kaybolur.</td><td>İnce kesit</td></tr>
+<tr><td>Zipper (fermuar, dış RF)</td><td>Frekans kodlama eksenine dik bant. Nedenleri: RF’in odaya sızması (güçlü dış sinyal, cep telefonu, açık kapı, kalkanlama sorunu); gradyan açılıp kapanırken oluşan magnetizasyon; pulsların mükemmel olmaması.</td><td>-</td></tr>
+<tr><td>Spike (çivi)</td><td>Görüntüde balıksırtı gibi tekrar eden eğik çizgiler. K-space’te tek hatalı veri noktası. Gevşek elektrik bağlantısı, kuru hava, hasta battaniyesi, statik elektrik.</td><td>Odanın nemini artır, servis çağır</td></tr>
+<tr><td>Trunkasyon / Gibbs</td><td>Ani sinyal değişimi olan yüzeylerde, o yüzeye paralel koyu çizgiler (faz kodlama yönünde). Yüksek frekanslı veri az (undersampling), matris küçük.</td><td>Matris sayısını artır</td></tr>
 </table></div>
-<p><b>Hareketi azaltma:</b> hasta eğitimi ve sedasyon, abdominal kompresyon, yüzüstü çekim, yağ baskılama, faz/frekans yönünü değiştirme, kalın kesit, solunum ve kalp tetikleme, satürasyon bandı, nefes tutmalı hızlı çekim.</p>
-<p><b>Manyetik duyarlılık:</b> manyetik güç çizgilerini çekme eğilimi. <b>Ferromanyetik</b> güçlü çeker (demir alaşımları), <b>paramanyetik</b> zayıf çeker (gadolinyum), <b>diamanyetik</b> zayıf iter (su). Titanyum, platin, alüminyum ferromanyetik değildir. Nedeni: ferromanyetik cisim veya yetersiz shimming.</p></div></details>
-<details><summary>Görüntü kalitesi: SNR, CNR, rezolüsyon</summary><div class="b"><ul>
-<li>Üç faktör: kontrast, uzaysal rezolüsyon, gürültü.</li>
-<li><b>SNR:</b> gürültü MR’da her zaman var; sinyal kaynağı sadece protonlar. <b>Uzun TR + kısa TE</b> yüksek SNR. Kesitler arası boşluk SNR’ı kısmen artırır.</li>
-<li><b>CNR:</b> lezyon ile normal doku sinyal farkı / gürültü.</li>
-<li>Rezolüsyon voksel boyutuna bağlı. Kesit inceltme ve FOV küçültme rezolüsyonu artırır ama <b>SNR’ı düşürür</b>.</li></ul></div></details>
-<details><summary>MR kalite kontrol</summary><div class="b"><ul>
-<li><b>Faraday kafesi (RF odası):</b> dış RF sinyallerinin görüntüye karışmasını engeller. Kapı tam kapanmalı. Fantomda tekrarlayan çizgi RF girişimini düşündürür.</li>
-<li>Manyetik alan cihaz çekim yapmasa da her zaman vardır.</li>
-<li>Fantom: bilinen boyutlu test nesnesi, hasta yerine çekilir. Testler: SNR, homojenlik, geometrik doğruluk, kesit kalınlığı/konumu, kontrast, ghosting, shimming, helyum.</li>
-<li>Hasarlı koil kullanılmaz. Uygunsuz sonuçta yerleşimi kontrol et, bir kez tekrarla, sürerse bildir. Kalibrasyon ve onarım teknisyenin işi değildir.</li></ul></div></details>
-<details><summary>Notlarda olmayan, hocanın dediği konular</summary><div class="b"><p class="note">Bunlar yüklenen notlarda yok, genel bilgidir. Kendi ders notunla doğrula.</p><ul>
-<li><b>Hasta manyetik alana girince:</b> protonlar B0 doğrultusunda hizalanır, net manyetizasyon oluşur, Larmor frekansında presesyon yapar.</li>
-<li><b>Paralel:</b> düşük enerjili, çoğunlukta. <b>Antiparalel:</b> yüksek enerjili, azınlıkta. Farkları net manyetizasyonu verir.</li>
-<li><b>Coiller:</b> body coil cihaza yerleşik, geniş alan. Yüzey coil yüzeye yakın yapılarda yüksek SNR. Hacim coil (baş, diz) çevreler.</li>
-<li><b>Slice overlap (cross-talk):</b> komşu kesitler birbirinin sinyalini bozar, SNR ve kontrast düşer; kesit arası boşlukla azalır.</li></ul></div></details>
-<details><summary>BT özeti</summary><div class="b"><ul>
-<li><b>HU:</b> −1000 ile +1000; su = 0, hava = −1000. <b>Piksel = FOV / matris</b>; FOV büyürse rezolüsyon düşer.</li>
-<li>FOV’u küçültmek için hasta tüpe yaklaşır, dedektörden uzaklaşır.</li>
-<li>Pencere <b>genişliği kontrastı</b>, pencere <b>seviyesi parlaklığı</b> kontrol eder.</li>
-<li>mAs ile doz doğrusal; mAs iki katına çıkınca SNR %41 artar.</li>
-<li><b>Smooth filtre:</b> kontrast rezolüsyon artar, gürültü azalır. <b>Sharp filtre:</b> uzaysal rezolüsyon ve gürültü artar.</li>
-<li><b>Pitch:</b> 1 konvansiyonel gibi; &gt;1 doz azalır, z rezolüsyon düşer, gürültü artar; &lt;1 overlap, doz artar.</li>
-<li>Spiral BT: slip ring, sürekli masa hareketi, interpolasyon. Kısa rotasyon zamanı hareket artefaktını azaltır.</li>
-<li>Gürültü = homojen ROI’de piksel değerlerinin standart sapması.</li>
-<li><b>Artefaktlar:</b> beam hardening (posterior fossa, petröz kemik; ince kesit, filtre, mAs); foton açlığı (omuz, streak); ring (tek dedektör, kalibrasyon); zebra (yüksek pitch; pitch düşür); stair-step (geniş kolimasyon); metal; inkomplet projeksiyon (FOV dışı); parsiyel volüm (ince kesit).</li>
-<li>Kalite kontrol: gürültü ve üniformite su fantomuyla (farklı ROI’lerde aynı HU hedeflenir); CT numarası tutarlılığı günlük.</li></ul></div></details>
+<p><b>Hareket artefaktını azaltma:</b> hasta eğitimi ve sedasyon; karına baskı, yüzüstü çekim; yağ baskılı sekans; faz veya frekans yönünü değiştirmek (hayalet ilgi alanından uzaklaşır); <b>kalın kesit</b>; solunum ve kalp tetikleme; satürasyon bandı; nefes tutmalı hızlı çekim.</p>
+<p><b>Manyetik duyarlılık:</b> bir maddenin manyetik güç çizgilerini kendine çekme eğilimi. <b>Ferromanyetik</b> güçlü çeker (demir alaşımları). <b>Paramanyetik</b> zayıf çeker (gadolinyum). <b>Diamanyetik</b> zayıf iter (su). Titanyum, platin ve alüminyum ferromanyetik değildir. Nedenleri: hasta veya cihazda ferromanyetik cisim, yetersiz shimming.</p></div></details>
+<details><summary>MR: görüntü kalitesi (SNR, CNR, rezolüsyon)</summary><div class="b"><ul>
+<li>Kaliteyi 3 şey belirler: <b>kontrast, uzaysal rezolüsyon, gürültü</b>.</li>
+<li><b>SNR (sinyal/gürültü):</b> yüksek SNR = daha iyi anatomik rezolüsyon. MR’de gürültü her zaman vardır. Sinyali artıracak dış kaynak yoktur, tek kaynak protonlardır. <b>Uzun TR ve kısa TE</b> yüksek SNR verir. Kesitler arası boşluk SNR’ı kısmen artırır.</li>
+<li><b>SNR nedir (kısaca):</b> yararlı sinyalin rastgele gürültüye oranı. Düşük SNR görüntünün <b>grenli</b> görünmesine neden olur.</li>
+<li><b>Gürültü nedir:</b> görüntüleme planına girmeyen dokulardan kaynaklanan sinyallerdir. Sinyal yüksek olsa bile gürültü yüksekse görüntü kalitesi düşer, yani SNR düşer. Kaliteyi artırmak için gürültü azaltılmalıdır.</li>
+<li><b>SNR ile rezolüsyon dengesi:</b> voksel küçültülünce (ince kesit, küçük FOV) detay artar ama SNR düşer ve lezyonun seçilebilirliği azalabilir. Bu yüzden ikisi arasında denge kurulur.</li>
+<li><b>SNR testi (kalite kontrol):</b> uygun fantom yerleştirilir, kayıtlı SNR protokolü çalıştırılır, otomatik QC sonucu veya onaylı ROI yöntemi kullanılır. Sonuç koile özgü referansla karşılaştırılır. Aynı fantom, koil ve sekansla alınan değerler kıyaslanır. Düşüş sürerse koil bağlantısı ve konumu kontrol edilip bildirilir. Paralel görüntülemede basit arka plan ROI yöntemi yanıltıcı olabilir.</li>
+<li><b>CNR (kontrast/gürültü):</b> lezyon ile normal doku arasındaki fark / gürültü. Lezyon parlaksa pozitif, koyuysa negatif.</li>
+<li><b>Uzaysal rezolüsyon</b> voksel boyutuna bağlı. Kesit kalınlığını azaltmak ve gradyan güçlerini artırıp FOV küçültmek rezolüsyonu artırır ama <b>SNR’ı düşürür</b>. Bu yüzden ikisi arasında denge kurulur.</li></ul></div></details>
+<details><summary>MR: kalite kontrol</summary><div class="b"><ul>
+<li>Amaç: görüntü kalitesini korumak, cihaz bozulmasını hasta çekilmeden fark etmek, tekrar çekimi azaltmak.</li>
+<li><b>Tekniker:</b> günlük güvenlik ve işlev kontrolü, fantom protokolü ve kayıt, uygunsuzluğu bildirme. <b>Kalibrasyon, onarım ve kabul testi</b> uzman ekibin işi.</li>
+<li><b>Faraday kafesi (RF odası):</b> dış radyo frekansı sinyallerinin görüntüye karışmasını engeller. Kapı tam kapanmalı. Fantomda tekrarlayan çizgi veya bant RF girişimini düşündürür: kapıyı ve ortam ekipmanlarını kontrol et, aynı protokolle tekrarla, sürerse bildir. Sızıntı ölçümü ve kafes onarımı servis işidir.</li>
+<li>Manyetik alan, cihaz çekim yapmasa da vardır.</li>
+<li><b>Fantom:</b> bilinen boyut ve özellikte test nesnesi. Hasta yerine çekilir. Kayıtlı QC sekansı değiştirilmeden çalıştırılır.</li>
+<li><b>RF koil kontrolü:</b> hasar bakılır. Sinyal kaybı veya bölgesel kararma varsa kaydedilir. <b>Hasarlı koil kullanılmaz.</b></li>
+<li>Testler: SNR, homojenlik, geometrik doğruluk (190 mm yerine 194 mm ölçülürse fark +4 mm), kesit kalınlığı ve konumu, yüksek kontrast çözünürlük, düşük kontrast, ghosting (faz yönünde tekrar), manyetik alan homojenliği (shimming), helyum ve cihaz uyarıları.</li>
+<li>Sonuç uygun değilse: fantom yerleşimini, koili ve protokolü kontrol et, güvenliyse bir kez tekrarla ve ikisini de kaydet, sapma sürerse bildir. Ciddi sorunda kullanımı durdur. Manuel shimming yapılmaz.</li></ul></div></details>
+<details><summary>BT: görüntü kalitesini belirleyenler</summary><div class="b"><ul>
+<li><b>mA ve kV:</b> mA, X ışını üretme hızı. mA × dönme süresi = mAs. Doz, mAs ile <b>doğrusal</b>: mA’yı %50 azaltmak dozu %50 azaltır. mAs artarsa foton sayısı, SNR ve kontrast çözünürlük artar, doz da artar. <b>mAs iki katına çıkınca SNR %41 artar.</b></li>
+<li><b>HU (Hounsfield):</b> her pikselin sayısı. Suyun zayıflamasını sıfır kabul eder. Ölçek −1000 ile +1000 arası.</li>
+<li><b>Matris:</b> piksellerden oluşan örgü (256, 512, 1024). <b>Piksel boyutu = FOV / matris</b>. Matris artarsa uzaysal rezolüsyon, rekonstrüksiyon ve arşivleme süresi artar.</li>
+<li><b>FOV:</b> görüntü alanı. Küçültmek için hasta <b>tüpe yaklaştırılır, dedektörden uzaklaştırılır</b>. Büyütmek için tersi. FOV büyüyünce piksel büyür, uzaysal rezolüsyon <b>azalır</b>. Zoomlama FOV’u küçültmek demektir.</li>
+<li><b>Pencereleme:</b> göz yaklaşık 20 gri ton ayırt eder. <b>Pencere genişliği kontrastı</b>, <b>pencere seviyesi parlaklığı</b> kontrol eder. Seviye, genişliğin tam orta noktasıdır.</li>
+<li><b>Filtreler:</b> <b>Smooth (soft)</b> kontrast rezolüsyonu artırır. <b>Sharp (edge enhance)</b> geometrik (uzaysal) rezolüsyonu artırır. Gürültü: smooth ≈ 7 HU, standart 17 HU, sharp 70 HU. Primer filtre tüp çıkışında düşük enerjili X ışınlarını uzaklaştırır.</li>
+<li><b>Pitch</b> = rotasyon başına masa hareketi / kesit kalınlığı. Pitch=1: konvansiyonel gibi. <b>Pitch &gt;1:</b> hasta dozu azalır, z eksenindeki çözünürlük azalır, efektif kesit kalınlığı ve gürültü artar. <b>Pitch &lt;1:</b> çözünürlük ve doz artar, kesitler üst üste biner. Genelde 1-2 seçilir.</li>
+<li><b>Helikal (spiral) BT:</b> tüp döner, masa sürekli hareket eder, kesintisiz hacimsel veri alınır. Slip ring ve interpolasyon kullanılır. Rotasyon süresi 3. jenerasyonda 3-4 sn, spiralde 0,375-1 sn. Kısa rotasyon hareket artefaktını azaltır.</li>
+<li><b>Gürültü:</b> homojen bir alanda (ROI) piksel değerlerinin standart sapması. Su fantomunda tüm pikseller 0 olmalıydı, gerçekte değişir.</li>
+<li>Uzaysal çözünürlük küçük objeleri ayırmaktır (çç/mm: standart 11, yüksek 14, çok yüksek 20). Kontrast çözünürlük farklı yoğunlukları ayırmaktır.</li></ul></div></details>
+<details><summary>BT: çekim ilkeleri, güvenlik, protokoller</summary><div class="b"><ul>
+<li>İnceleme gerekçesi ve hekim isteği olmalı. Önce <b>gebelik</b> ve <b>iyot alerjisi</b> sorulur. Hasta bilgilendirilir, onam alınır. Görüntüde hasta kimliği, tarih ve taraf bilgisi olur.</li>
+<li><b>ALARA:</b> mümkün olan en az doz. Dozu azaltan parametreler: tüp akımı, rotasyon zamanı, kV, pitch, kolimasyon. Biri düşünce görüntü kalitesi için bir diğeri artırılır.</li>
+<li>Rotasyon süresini yarıya indirmek, mA’yı yarıya indirmek kadar doz düşürür ama uzaysal çözünürlük azalır. kV düşürmek dozu (karesiyle) çok azaltır ama penetrasyon düştüğü için tercih edilmez. Pitch yüksekse doz düşer.</li>
+<li><b>Çocukta:</b> pitch artırılır, düşük mA veya otomatik modülasyon, kısmi tarama.</li>
+<li>Çalışan çekim sırasında odada kalmaz; gerekirse kurşun önlük, tiroid koruyucu, gözlük. Kontrast reaksiyonunda ilk müdahaleyi hekim yapar.</li>
+<li><b>Akciğer:</b> kesit 0,625-2 mm (≤1 mm tercih), kesit aralığı 10-20 mm, kemik veya yüksek uzaysal frekanslı algoritma, inspiryum sonunda tek nefes tutma. <b>Alt abdomen:</b> helikal, sırtüstü eller yukarıda, FOV 30-40 cm, pencere genişliği 350, seviyesi 50, 120 kVp ve 150-200 mAs. <b>Beyin:</b> aksiyal kesitler infraorbitameatal çizgiye paralel, kesit 1,5 mm, pitch 1. <b>Servikal:</b> kesit 3 mm (vokal kordda 1,5 mm), kontrast 60 ml, 2-2,5 ml/sn, gecikme 50 sn.</li></ul></div></details>
+<details><summary>BT: artefaktlar</summary><div class="b"><ul>
+<li><b>Artefakt:</b> görüntüde görünen ama taranan nesnede olmayan, yanıltıcı yapı. Nedenleri: hasta, fizik, cihaz.</li>
+<li><b>Beam hardening (ışın sertleşmesi):</b> düşük enerjili X ışınları kolay emilir, dedektöre sert demet ulaşır, voksel olduğundan az hesaplanır, çizgilenme olur. En çok <b>posterior fossa ve petröz kemikte</b>. Filtre ve yazılım, kesit inceltme, mAs artırma azaltır.</li>
+<li><b>Parsiyel volüm:</b> doku vokseli tam doldurmazsa ortalama dansite alınır. Yok edilemez, kesit inceltilerek azaltılır.</li>
+<li><b>Foton açlığı:</b> yoğun bölgede (örn. omuz) dedektöre yetersiz foton gelir, yatay çizgilenme (streak).</li>
+<li><b>Ring (halka):</b> tek dedektör bozulur. Çözüm dedektör kalibrasyonu.</li>
+<li><b>Zebra</b> (reformat görüntüde): yüksek pitch gibi z rezolüsyonunun bozulduğu durumda. Çözüm pitch’i düşürmek.</li>
+<li><b>Stair step</b> (reformat): geniş kolimasyon, overlapping rekonstrüksiyon yoksa. Çözüm kesit kalınlığını azaltmak.</li>
+<li><b>Tüpte arc:</b> anot-katotta tungsten buharı, tıkırtı sesi. Buhar uzaklaştırılır veya tüp yenilenir.</li>
+<li><b>Metal:</b> çizgilenme. Metal çıkarılır, gantri açısı değiştirilir, kesit inceltilir, kV artırılır.</li>
+<li><b>Hareket:</b> en kısa çekim süresi, kardiyak gating. <b>İnkomplet projeksiyon:</b> hastanın bir kısmı FOV dışında kalırsa bulanıklık ve çizgilenme.</li></ul></div></details>
+<details><summary>BT: kalite kontrol</summary><div class="b"><ul>
+<li>Kabul testi: hasta taranmadan önce ve büyük onarımdan (tüp, dedektör değişimi) sonra. Rutin QC: değişiklikleri görüntü bozulmadan yakalamak için.</li>
+<li><b>Tüp ısıtma</b> her gün, ilk hastadan önce; kıvılcım veya olağandışı ses varsa cihaz kullanılmaz.</li>
+<li><b>Gürültü ve üniformite:</b> su fantomuyla, haftalık. Gürültü = ROI’deki HU’ların standart sapması. Üniformite: farklı ROI’lerde aynı HU çıkması. Tabloda CT numarası tutarlılığı ve gürültü “her gün”.</li>
+<li>Aylık: uzaysal çözünürlük (çizgi çifti fantomu), kontrast çözünürlük, lineerite (CT numarası ile zayıflama ilişkisi), aksiyel ve helikal hareket testi.</li>
+<li>Kabul sınırları: masa uzaklık göstergesi 20 cm’de ±2 mm; gantri eğimi ±3°; kesit hassasiyeti ±1 mm; CTDI ve saçılan doz ±%20.</li>
+<li><b>CTDI:</b> kesit başına soğurulan doz. PMMA fantomla ölçülür. Doz ölçümlerini medikal fizikçi yapar.</li></ul></div></details>
 </section>
 
 <section id="p1" role="tabpanel" aria-labelledby="t1" hidden>
@@ -138,36 +183,36 @@ details[open] summary{border-bottom:1px solid var(--line)}
 </main>
 <script>
 var Q=[
-["MR","Radyoterapi sonrası eski lezyon bölgesinde yeni bir kitle var; T1 ve T2’nin ikisinde de hipointens. En olası yorum?",["Tümör nüksü","Fibrozis","Ödem","Kist"],1,"Lezyonlar T2’de parlaktır. İki sekansta da koyu olan, su içermeyen doku hangisi?"],
-["MR","Faz yönünde FOV dışındaki doku karşı tarafa binmiş. Doğru ad ve çözüm?",["Hareket – faz yönünü değiştirmek","Katlanma – FOV’u büyütmek","Gibbs – matrisi küçültmek","Kimyasal şift – bandı artırmak"],1,"Yetersiz örnekleme ve “wrap around” kelimeleri hangi artefaktı çağrıştırıyor? Çözüm, dışarıda kalan dokuyu içeri almak."],
-["MR","K-space’in merkezi dolarken hasta aniden hareket ediyor. Ne görülür?",["Ghosting","Smearing","Zipper","Gibbs"],1,"Merkez hangi bilgiyi taşır? Bu bilgi bozulunca yapılar birbirine karışır; ghost ise çevre dolarken olur."],
-["MR","Hangisi manyetik duyarlılık artefaktını azaltmaz?",["Kısa TE","Bant genişliğini artırmak","GRE ve eko-planar seçmek","SE ve TSE kullanmak"],2,"Metal çevresindeki faz kaymasına en duyarlı sekanslar hangileri? Onları tercih etmek sorunu büyütür."],
-["MR","Kimyasal şift en belirgin hangi koşulda olur?",["Düşük alan, geniş bant","Yüksek alan, dar bant","Yüksek alan, geniş bant","Düşük alan, dar bant"],1,"Alan gücüyle doğru, bant genişliğiyle ters orantılı. İkisini aynı anda büyütecek kombinasyonu seç."],
-["MR","Faraday kafesinin görevi nedir?",["Manyetik alanı oda dışına sızdırmamak","Dış RF sinyallerinin görüntüye karışmasını engellemek","Helyumu soğuk tutmak","Gradyan bobinlerini soğutmak"],1,"Kafesin adı “RF odası” ile birlikte geçer. Zipper artefaktının dış kaynağını düşün."],
-["MR","Hasta yokken fantom görüntüsünde frekans kodlama eksenine dik tekrarlayan bant var. İlk şüphe ve kontrol?",["Katlanma – FOV büyüt","RF girişimi – kapı ve odadaki izinsiz cihaz","Kimyasal şift – bandı artır","Gibbs – matrisi artır"],1,"Hareket yok, hasta yok. Dışarıdan sızan hangi sinyal kaynakları sayılmıştı (kapı, telefon)?"],
-["MR","T2 ağırlıklı görüntüde BOS ve lezyon nasıl görünür?",["BOS siyah, lezyon hipointens","BOS beyaz, lezyon hiperintens","BOS beyaz, lezyon hipointens","BOS siyah, lezyon hiperintens"],1,"T2 patolojiyi gösterir; suyu parlak yapar. Lezyonda su artar."],
-["MR","Gd-DTPA için doğru olan hangisi?",["T2’yi uzatır, T2A’da kullanılır","Dokunun T1’ini kısaltır, T1A’da kullanılır","T1’i uzatır, T1A’da kullanılır","İyonizandır, bu yüzden güvenli değildir"],1,"Kontrast madde “sadece T1 ağırlıklı” görüntülerde kullanılıyordu. Parlaklık artıyorsa T1 ne olmuş olmalı?"],
-["MR","K-space için doğru olan hangisi?",["Merkez çözünürlük ve kenar keskinliğini taşır","Merkez kontrast ve SNR bilgisini taşır","Çevre sadece düşük frekans içerir","Hareketten etkilenmez"],1,"Düşük frekans = geniş, yumuşak kontrast farkları. Düşük frekanslar k-space’in neresinde?"],
-["MR","Ghosting hakkında doğru olan hangisi?",["K-space merkezi dolarken, frekans yönünde oluşur","K-space çevresi dolarken, faz yönünde tekrarlar oluşur","Sadece metal varlığında oluşur","Matris küçültülünce azalır"],1,"Kalp ve solunum gibi periyodik hareketler; nesne faz ekseni boyunca yanlış yere kodlanır."],
-["MR","Aşağıdakilerden hangisi MR artefaktı DEĞİLDİR?",["Katlanma","Kimyasal şift","Zebra","Gibbs"],2,"Zebra artefaktı yüksek pitch ile ilişkiliydi. Pitch hangi cihazın parametresi?"],
-["MR","Manyetik özellikler için doğru eşleşme hangisi?",["Gadolinyum diamanyetik","Su diamanyetik, zayıf iter","Titanyum güçlü ferromanyetik","Demir alaşımları zayıf çeker"],1,"İtmek diamanyetiktir. Günlük hayatta en bol bulunan, MR’da en çok sinyal veren madde hangisi?"],
-["MR","Kesit kalınlığı 5 mm’den 2 mm’ye indirilirse?",["Parsiyel volüm artar, SNR artar","Parsiyel volüm azalır, SNR düşer","Parsiyel volüm azalır, SNR artar","İkisi de değişmez"],1,"Voksel küçülüyor: içindeki doku karışımı ve toplanan proton sayısı nasıl değişir?"],
-["MR","Gibbs (truncation) artefaktını azaltmak için ne yapılır?",["Matrisi küçültmek","Matrisi artırmak","FOV’u küçültmek","Kesiti kalınlaştırmak"],1,"Keskin kenarları belirleyen yüksek frekanslı veri yetersiz örnekleniyor. Örnek sayısını artırmak için?"],
-["MR","Yüksek SNR için hangi TR/TE seçilir?",["Kısa TR, uzun TE","Uzun TR, kısa TE","Kısa TR, kısa TE","Uzun TR, uzun TE"],1,"Protonlar tam toparlansın, sinyal sönmeden okunsun."],
-["MR","Hangisi MR’ın avantajı DEĞİLDİR?",["İyonizan ışın kullanılmaması","Akciğer parankiminin çok iyi görüntülenmesi","Her düzlemde görüntü alınması","Kemiğe komşu yapıların iyi görülmesi"],1,"Hava ile dolu doku MR’da ne yapar? Zayıf yanlar listesine bak."],
-["MR","Fantomda bölgesel kararma var (kafa koili), aynı protokolde tekrar çekimde de sürüyor. Doğru yaklaşım?",["Hasta çekimine devam etmek","Sonucu kaydedip bildirmek, gerekirse koili kullanımdan çıkarmak","Koili kendin kalibre etmek","Sekansı değiştirip yeniden denemek"],1,"Teknisyenin görev sınırı: kontrol, kaydet, bildir. Kalibrasyon kimin işi?"],
-["MR","Paralel ve antiparalel protonlar için doğru olan (genel bilgi)?",["Antiparalel olanlar çoğunluktadır","Paralel olanlar düşük enerjili ve çoğunluktadır","İkisi eşit sayıdadır","Paralel olanlar yüksek enerjilidir"],1,"Doğal eğilim düşük enerjili duruma yerleşmektir. Net manyetizasyonu kim yaratır?"],
-["MR","Slice overlap (cross-talk) için doğru olan (genel bilgi)?",["Komşu kesitlerin birbirinin sinyalini bozması; kesit arası boşlukla azalır","Kesitlerin hiç örtüşmemesi","Sadece yağ baskılı sekanslarda olur","Gibbs artefaktının diğer adıdır"],0,"“Kesitler arası boşluk SNR’ı kısmen artırır” cümlesini hatırla."],
-["BT","Sharp (kemik) filtre ile yumuşak doku filtresi karşılaştırıldığında doğru olan?",["Sharp’ta kontrast rezolüsyon artar, gürültü azalır","Sharp’ta uzaysal rezolüsyon artar, gürültü artar","Sharp’ta uzaysal rezolüsyon azalır, gürültü artar","Gürültü farkı yoktur"],1,"Keskinlik ve gürültü birlikte gider. Smooth hangisini kazandırıyordu?"],
-["BT","Pitch 1’den 2’ye çıkarılırsa?",["Doz artar, z rezolüsyon artar","Doz azalır, z rezolüsyon azalır, gürültü artar","Doz azalır, z rezolüsyon artar","Doz değişmez"],1,"Hasta daha hızlı taranıyor. Z eksenindeki örnekleme sıklaşır mı seyrekleşir mi?"],
-["BT","FOV 40 cm’den 20 cm’ye iniyor, matris 512×512 sabit. Hangisi doğru?",["Piksel ≈0,78 mm’den ≈0,39 mm’ye iner, rezolüsyon artar","Piksel büyür, rezolüsyon artar","Piksel ≈0,39’dan ≈0,78 mm’ye çıkar, rezolüsyon azalır","Piksel değişmez"],0,"Piksel = FOV / matris. 400/512 ile 200/512’yi hesapla."],
-["BT","HU ölçeği için doğru olan hangisi?",["Su +1000, hava 0","Su 0, hava −1000","Su −1000, hava 0","Su +100, hava −100"],1,"Ölçek suyun zayıflamasını sıfır kabul eder."],
-["BT","Pencere genişliği ve seviyesi neyi kontrol eder?",["Genişlik parlaklığı, seviye kontrastı","Genişlik kontrastı, seviye parlaklığı","İkisi de kontrastı","İkisi de gürültüyü"],1,"Seviye, genişliğin tam orta noktasıdır."],
-["BT","mAs iki katına çıkarılırsa?",["SNR yaklaşık %41 artar, doz artar","SNR iki katı olur, doz aynı kalır","SNR düşer, doz artar","SNR değişmez, doz iki katı olur"],0,"Doz mAs ile doğrusal. SNR ise karekökle artar (√2)."],
-["BT","Petröz kemik ve posterior fossa çevresinde koyu çizgilenme. Hangisi?",["Ring","Beam hardening","Zebra","Stair-step"],1,"Düşük enerjili fotonlar emilip demet “sertleşiyor”. Yoğun kemiğin çevresinde olur."],
-["BT","Ring artefaktının nedeni ve çözümü?",["Hareket – sedasyon","Tek dedektör bozulması – kalibrasyon","Metal – kV artırma","Yüksek pitch – düşürme"],1,"Halka, merkezden eşit uzaklıkta tek bir kanalın hatasından doğar."],
-["BT","Reformat görüntüde zebra artefaktını azaltmak için?",["Pitch’i düşürmek","Pitch’i artırmak","Kolimasyonu genişletmek","mAs’i azaltmak"],0,"Z eksenindeki rezolüsyon bozulduğunda çıkar; sebep pitch’in yüksekliği."],
-["BT","BT’de gürültü nasıl ölçülür?",["ROI’de HU ortalamasıyla","ROI’de HU standart sapmasıyla","En yüksek HU ile","Piksel sayısıyla"],1,"Mükemmel dünyada su fantomunda tüm pikseller 0 olurdu. Sapma neyi ölçer?"]
+["MR","Radyoterapi sonrası eski lezyon bölgesinde yeni bir kitle var; T1 ve T2’nin ikisinde de hipointens. En olası yorum?",["Tümör nüksü","Fibrozis","Ödem","Kist"],1,"Lezyonlar T2’de parlaktır. İki sekansta da koyu olan, eski yara dokusu hangisi?"],
+["MR","Faz yönünde FOV dışındaki doku karşı tarafa binmiş. Doğru ad ve çözüm?",["Hareket – faz yönünü değiştirmek","Katlanma – FOV’u büyük tutmak","Gibbs – matrisi küçültmek","Spike – nemi artırmak"],1,"Yetersiz örnekleme (aliasing). Notta çözüm tek cümleydi: FOV yeterince ... tutulur."],
+["MR","K-space’in ortası dolarken hasta aniden hareket ediyor. Ne görülür?",["Ghosting","Smearing (çamurlaşma)","Zipper","Gibbs"],1,"Orta kısım hangi bilgiyi taşır? Yapılar birbirine karışır. Ghosting ise çevre dolarken olur."],
+["MR","Hangisi manyetik duyarlılık artefaktını azaltmaz?",["Kısa TE","Bant genişliğini artırmak","GRE ve eko-planar sekans seçmek","SE ve TSE kullanmak"],2,"Notta “GRE ve eko-planar yerine ...” diye geçiyordu. Yerine konan sekanslar işe yarar, yerine geçilenler yaramaz."],
+["MR","Kimyasal şift hangi koşulda en belirgindir?",["Düşük alan, geniş bant","Yüksek alan, dar bant","Yüksek alan, geniş bant","Düşük alan, dar bant"],1,"Manyetik alan gücüyle doğru, bant genişliğiyle ters orantılı. İkisini aynı anda büyütecek kombinasyonu seç."],
+["MR","Faraday kafesinin (RF odası) görevi nedir?",["Manyetik alanı oda dışına sızdırmamak","Dış radyo frekansı sinyallerinin görüntüye karışmasını engellemek","Helyumu soğuk tutmak","Gradyan bobinlerini soğutmak"],1,"Notta “RF odası ve Faraday kafesi” birlikte geçer. İlk madde ne diyordu?"],
+["MR","Hasta yokken fantom görüntüsünde düzenli çizgiler/bant var. İlk şüphe ve kontrol?",["Katlanma – FOV büyüt","RF girişimi – RF kapısı ve ortamdaki ekipmanlar","Kimyasal şift – bandı artır","Gibbs – matrisi artır"],1,"Hareket yok, hasta yok. QC notundaki vaka: “fantomda çizgiler”. Neye bakılıyordu?"],
+["MR","T2 ağırlıklı görüntüde BOS ve lezyon nasıl görünür?",["BOS siyah, lezyon hipointens","BOS beyaz, lezyon hiperintens","BOS beyaz, lezyon hipointens","BOS siyah, lezyon hiperintens"],1,"T2 patolojiyi gösterir ve suyu beyaz yapar. Lezyonda su artar."],
+["MR","GdDTPA için doğru olan hangisi?",["T2’yi uzatır, T2A’da kullanılır","Dokunun T1’ini kısaltır, sadece T1A’da kullanılır","T1’i uzatır, T1A’da kullanılır","İyotludur, T2A’da kullanılır"],1,"Notta: “sadece ... ağırlıklı görüntülerde kullanılır”. Nedeni olarak T değerini kısalttığı yazıyordu."],
+["MR","T1 ve T2 relaksasyonu için doğru olan hangisi?",["T1 enine yönde sönme, T2 uzunlamasına dönüş süresidir","T1 uzunlamasına (longitudinal) dönüş, T2 enine (transvers) sinyal sönme süresidir","İkisi de uzunlamasına yöndedir","T1 eko zamanı, T2 tekrarlama zamanıdır"],1,"T1 = spin-örgü, protonlar eski konumuna döner. T2 = spin-spin, sinyal söner. Eko ve tekrarlama zamanı ise TE ve TR’ydi."],
+["MR","Ghosting için doğru olan hangisi?",["K-space ortası dolarken, frekans yönünde oluşur","K-space çevresi dolarken oluşur; nesne faz ekseni boyunca yanlış yere kodlanır","Sadece metal varlığında oluşur","Matris küçültülünce azalır"],1,"Kalp, solunum, damar pulsasyonu gibi hareketler. Nesne hangi eksen boyunca yanlış yere kodlanıyordu?"],
+["MR","Hangisi MR artefaktı DEĞİLDİR?",["Katlanma","Kimyasal şift","Zebra","Gibbs"],2,"MR artefakt listesine bak. Zebra, BT notlarında reformat görüntüdeki artefaktlar arasında geçiyor."],
+["MR","Manyetik özellikler için doğru eşleşme hangisi?",["Gadolinyum diamanyetik","Su diamanyetik, zayıf iter","Titanyum güçlü ferromanyetik","Demir alaşımları zayıf çeker"],1,"İten madde diamanyetik. Notta “su” yazan satırı hatırla."],
+["MR","Kesit kalınlığı 5 mm’den 2 mm’ye indirilirse?",["Parsiyel volüm artar, SNR artar","Parsiyel volüm azalır, SNR düşer","Parsiyel volüm azalır, SNR artar","İkisi de değişmez"],1,"Parsiyel volümün çözümü ince kesitti. Rezolüsyon artarken SNR ne oluyordu?"],
+["MR","Gibbs (trunkasyon) artefaktını önlemek için ne yapılır?",["Matris sayısını azaltmak","Matris sayısını artırmak","Kesiti kalınlaştırmak","Faz yönünü değiştirmek"],1,"Notta “... sayısının artırılması ile bu artefaktların oluşması engellenir” diyordu."],
+["MR","Yüksek SNR için hangi TR/TE seçilir?",["Kısa TR, uzun TE","Uzun TR, kısa TE","Kısa TR, kısa TE","Uzun TR, uzun TE"],1,"Notta tek cümle: “seçilen uzun ... ve kısa ... ile yüksek SNR elde edilir.”"],
+["MR","Hangisi MR’ın avantajı DEĞİLDİR?",["İyonizan ışın kullanılmaması","Akciğer parankiminin iyi görüntülenmesi","Her düzlemde görüntü alınması","Kemiğe komşu yapıların iyi görülmesi"],1,"Hava dolu doku MR’da sinyal vermez. Zayıf yanlar listesinin ilk maddesi."],
+["MR","Fantomda kafa koilinde bölgesel kararma var, aynı protokolde tekrar çekimde de sürüyor. Doğru yaklaşım?",["Hasta çekimine devam etmek","Kaydet, bildir, gerekirse koili kullanımdan çıkar","Koili kendin kalibre etmek","Sekansı değiştirip denemek"],1,"QC notundaki vaka cevabı: güvenli kontroller, kayıt, bildirim. Kalibrasyon kimin işi?"],
+["MR","Görüntüde balıksırtı gibi tekrar eden eğik çizgiler var. Neden ve çözüm?",["Metal – kısa TE","K-space’te tek hatalı veri noktası (statik elektrik, kuru hava) – nemi artır, servis","Yağ-su farkı – matris artır","FOV küçük – FOV büyüt"],1,"Balıksırtı = spike (çivi). Notta çözüm iki maddeydi: odanın ... ve servis."],
+["MR","Hangisi hareket artefaktını azaltmaz?",["Hasta eğitimi ve sedasyon","Solunum ve kalp tetikleme","Satürasyon bandı","Kesit kalınlığını azaltmak"],3,"Notta listede “kalın kesit” yazıyordu. Tersini yapmak yardımcı olur mu?"],
+["BT","Boyutsal (uzaysal) rezolüsyonu artırmakla ilgili YANLIŞ ifade hangisi?",["Piksel ve voksel küçültülmesi","Piksel ve voksel büyütülmesi","Kesit kalınlığının küçültülmesi","Dedektör boyutunun küçültülmesi ve sayısının artırılması"],1,"Rezolüsyon artsın diyorsan pikselleri küçülten mi büyüten mi seçersin?"],
+["BT","Görüntü alanını (FOV) küçültmek için ne yapılır?",["Kesit kalınlığı büyütülür","Hasta dedektöre yaklaştırılır, tüpten uzaklaştırılır","Hasta tüpe yaklaştırılır, dedektörden uzaklaştırılır","Hasta tüp ve dedektöre eşit uzaklıkta konumlandırılır"],2,"Notta “FOV’u küçültmek için hasta, gantri boşluğunda ...” cümlesi var."],
+["BT","Pitch 1’den 2’ye çıkarılırsa?",["Doz artar, z eksen çözünürlük artar","Doz azalır, z eksen çözünürlük azalır, gürültü artar","Doz azalır, z eksen çözünürlük artar","Doz değişmez"],1,"Pitch 1’den büyükse: azaltılmış hasta dozu ve düşük aksiyel uzaysal çözünürlük."],
+["BT","Sharp ve smooth filtre için doğru olan hangisi?",["Smooth uzaysal rezolüsyonu, sharp kontrast rezolüsyonu artırır","Sharp geometrik (uzaysal) rezolüsyonu, smooth kontrast rezolüsyonu artırır","İkisinin gürültüsü aynıdır","Sharp’ta gürültü ≈ 7 HU, smooth’ta ≈ 70 HU"],1,"Notta: “Soft filtre kontrast rezolüsyonu artırmak için, sharp filtre geometrik rezolüsyonu artırmaya yönelik”."],
+["BT","mAs iki katına çıkarılırsa?",["SNR yaklaşık %41 artar, doz da artar","SNR iki katı olur, doz aynı kalır","SNR düşer, doz artar","SNR değişmez, doz iki katı olur"],0,"Notta bir yüzde değer vardı. Doz mAs ile doğrusal."],
+["BT","Petröz kemik ve posterior fossa çevresinde çizgilenme. Hangisi?",["Ring","Beam hardening","Zebra","Stair step"],1,"Düşük enerjili fotonlar emilip demet sertleşiyor. “En fazla posterior fossa ve petröz kemik”."],
+["BT","Ring (halka) artefaktının nedeni ve çözümü?",["Hareket – sedasyon","Tek dedektör bozulması – dedektör kalibrasyonu","Metal – kV artırma","Yüksek pitch – düşürme"],1,"Notta ilk cümle: “Tek bir ... bozulması buna yol açar.”"],
+["BT","Reformat görüntüdeki artefaktlar için doğru eşleşme hangisi?",["Zebra – yüksek pitch – pitch’i düşür","Stair step – dar kolimasyon – pitch’i artır","Zebra – metal – kV artır","Stair step – hareket – sedasyon"],0,"Z eksenindeki rezolüsyon bozulunca zebra çıkar. Stair step için çözüm başka bir şeydi (kesit)."],
+["BT","Pencere genişliği ve pencere seviyesi neyi kontrol eder?",["Genişlik parlaklığı, seviye kontrastı","Genişlik kontrastı, seviye parlaklığı","İkisi de kontrastı","İkisi de gürültüyü"],1,"Seviye, genişliğin tam orta noktasıdır. Hangisi parlaklık?"],
+["BT","BT’de gürültü nasıl ölçülür?",["ROI’de HU ortalamasıyla","Homojen alandaki ROI’de HU’ların standart sapmasıyla","En yüksek HU değeriyle","Piksel sayısıyla"],1,"Su fantomunda tüm pikseller 0 olmalıydı ama gerçekte değişirler. Bu değişimin ölçüsü hangisi?"]
 ];
 var st=[],f="all",qs=document.getElementById("qs");
 function reset(){st=Q.map(function(){return{first:null,done:false}});render()}
